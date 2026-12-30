@@ -1,0 +1,44 @@
+{
+  "podcast-premium": {
+    "hook_seconds": 3,
+    "zoom_percent_max": 6,
+    "highlight": "#FFE137",
+    "subtitle_lines_max": 2
+  },
+  "kinetic-typography": {
+    "hook_seconds": 3.5,
+    "zoom_percent_max": 5,
+    "highlight": "#FFEA28",
+    "subtitle_lines_max": 2
+  },
+  "cinematic-finance": {
+    "hook_seconds": 4,
+    "zoom_percent_max": 7,
+    "highlight": "#FFD875",
+    "subtitle_lines_max": 2
+  },
+  "viral-clipping": {
+    "hook_seconds": 2,
+    "zoom_percent_max": 10,
+    "highlight": "#FFE600",
+    "subtitle_lines_max": 2
+  },
+  "documentary": {
+    "hook_seconds": 4,
+    "zoom_percent_max": 4,
+    "highlight": "#EAEAEA",
+    "subtitle_lines_max": 2
+  },
+  "luxury-minimalist": {
+    "hook_seconds": 3,
+    "zoom_percent_max": 3,
+    "highlight": "#E9D5AB",
+    "subtitle_lines_max": 2
+  },
+  "high-energy": {
+    "hook_seconds": 1.8,
+    "zoom_percent_max": 12,
+    "highlight": "#F4FF45",
+    "subtitle_lines_max": 2
+  }
+}
