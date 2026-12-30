@@ -1,0 +1,14 @@
+interface:
+  display_name: Watch Goods Clipper
+  short_description: Klip podcast, audit brief Clippo, dan caption Indonesia
+  default_prompt: Gunakan $watch-goods-clipper untuk cek brief dan pilih satu momen
+    utuh dari podcast ini, lalu siapkan hook, panduan edit portrait, dan caption.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
